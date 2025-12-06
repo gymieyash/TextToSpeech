@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #6a85b6, #bac8e0);
+    font-family: Arial, sans-serif;
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    align-items: center;
+}
+
+.mic-container{
+    display: flex;
+    height: 50px;
+    width: 500px;
+    background-color: white;
+    border: 2px solid white;
+    border-radius:25px ;
+    padding: 0 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.mic-bar{
+    flex:1;
+    height: 100%;
+}
+
+.mic-button {
+    width: 40px;
+    height: 40px;
+    background: #eeeeee;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 22px;
+    transition: 0.2s;
+}
+.mic-button.active {
+    background: red;
+    color: white;
+    transform: scale(1.1);
+}
+
+.speech-logs {
+    margin-top: 30px;
+    width: 500px;
+}
+
+.speech-item {
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
